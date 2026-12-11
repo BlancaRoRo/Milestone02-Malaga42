@@ -1,4 +1,4 @@
-*Este proyecto ha sido creado como parte del currículo de 42 por Blromero*
+*Este proyecto ha sido creado como parte del currículo de 42 por blromero*
 
 # **'Descripción'**
 Este repositorio contiene el ***Milestone 02*** del currículo de 42 Málaga: un conjunto de módulos para aprender ***Python*** paso a paso, desde lo más básico hasta la programación orientada a objetos avanzada y la validación de datos.
